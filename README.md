@@ -1,6 +1,6 @@
 # Açaí da Bibi — Landing Page
 
-Landing page para uma açaiteria fictícia chamada **Açaí da Bibi**, desenvolvida
+Landing page para uma açaiteria  **Açaí da Bibi**, desenvolvida
 como projeto da disciplina de Desenvolvimento Web.
 
 ## Aluno
