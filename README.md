@@ -9,27 +9,42 @@ Eric G. Andrade
 ## Sobre o projeto
 O site apresenta o cardápio, a história da açaiteria e informações de contato,
 com identidade visual (cores e logo) baseada na marca "Açaí da Bibi". A
-navegação principal acontece em uma única página (`index.html`), com páginas
-complementares para o cardápio completo e o formulário de contato.
+navegação principal acontece em uma única página (`index.html`), com uma
+página complementar para o cardápio completo.
 
-## Estrutura do site
+## Tecnologias, bibliotecas e plug-ins utilizados
 
-- **`index.html`** — página principal (one-page), contendo:
-  - Cabeçalho com logo e menu de navegação
-  - Hero (chamada principal com foto da logo)
-  - Cardápio em destaque, dividido em "Mais Vendidos" e "Deliciosos"
-  - Sobre (resumo da história)
-  - Contato (endereço, WhatsApp e horário)
-  - Rodapé
-- **`pages/cardapio.html`** — cardápio completo, com todos os produtos e seus
-  tamanhos (200ml / 300ml / 500ml) e preços
-- **`pages/contato.html`** — formulário de contato funcional, com validação
-  client-side em HTML5
-- **`pages/sobre.html`** — história expandida da Bibi *(em desenvolvimento)*
+- **HTML5** semântico (`header`, `nav`, `main`, `section`, `article`, `footer`)
+- **CSS3** — variáveis de cor, Flexbox, Grid, media queries (responsividade)
+- **Bootstrap 5.3.3** (via CDN) — navbar responsiva com menu hambúrguer
+- **JavaScript** (vanilla):
+  - Botão "voltar ao topo" (aparece/some conforme a rolagem da página)
+  - Destaque automático do link do menu conforme a seção visível na tela
+    (via `IntersectionObserver`)
+- **jQuery 3.7.1** (via CDN)
+- **jQuery Mask Plugin 1.14.16** (via CDN) — máscara automática no campo de
+  telefone do formulário de contato: `(00) 00000-0000`
 
-## Tecnologias utilizadas até o momento
-- HTML5 semântico (`header`, `nav`, `main`, `section`, `article`, `footer`)
-- CSS3 (variáveis de cor, Flexbox, Grid, media queries para responsividade)
+## Como executar o projeto
+
+Não há instalação nem build necessários — é um site estático.
+
+1. Baixe ou clone este repositório.
+2. Abra o arquivo `index.html` diretamente no navegador (duplo clique),
+   ou use a extensão "Live Server" no VSCode para abrir com recarregamento
+   automático.
+3. Todas as bibliotecas (Bootstrap, jQuery, jQuery Mask) são carregadas via
+   CDN — é necessário estar conectado à internet para que o site funcione
+   com todo o estilo e interatividade.
+
+## Principais telas e funcionalidades
+
+- **Home (`index.html`)**: cabeçalho com navbar responsiva (Bootstrap),
+  seção de abertura (Hero) com a logo, cardápio em destaque dividido em
+  "Mais Vendidos" e "Deliciosos", seção Sobre, formulário de contato com
+  máscara de telefone automática, e botão flutuante para voltar ao topo.
+- **Cardápio completo (`pages/cardapio.html`)**: todos os produtos com
+  foto, descrição e tamanhos (200ml / 300ml / 500ml) com preços.
 
 ## Estrutura de pastas
 projeto-web/
@@ -42,13 +57,4 @@ projeto-web/
 │ └── style.css
 ├── /js
 │ └── script.js
-├── /img
 └── README.md
-
-
-## Status atual
-- ✅ Entrega N1: estrutura HTML5 semântica, CSS próprio (sem framework),
-  layout com Flexbox/Grid, responsivo (testado em desktop, tablet e mobile)
-- ⏳ `pages/sobre.html` — conteúdo ainda pendente
-- ⏳ Entrega N2 (próxima etapa): Bootstrap, JavaScript, jQuery e refinamentos
-  de validação do formulário
